@@ -4,19 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Rock Paper Scissors</h1>
+    <div class="container">
+        <h1>Rock Paper Scissors</h1>
+        <p class="subtitle">First to 5 wins!</p>
+        
+        <div id="buttons">
+            <button id="rock" class="emoji">&#9994;
+                <span class="button-label">Rock</span>
+            </button>
 
-    <div id="buttons">
-        <button id="rock">Rock</button>
-        <button id="paper">Paper</button>
-        <button id="scissors">Scissors</button>
+            <button id="paper" class="emoji">&#9995;
+                <span class="button-label">Paper</span>
+            </button>
+
+            <button id="scissors" class="emoji">&#9996;
+                <span class="button-label">Scissors</span>
+            </button>
+        </div>
+
+        <div id="results">Choose your weapon!</div>
+        <div id="score"></div>
     </div>
 
-    <div id="results"></div>
-    <div id="score"></div>
-
     <script src="main.js"></script>
+    <footer>
+        <p>Made by <a href="https://github.com/dzenardas" target="_blank">@dzenardas</a></p>
+    </footer>
 </body>
 </html>

@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #97a3da;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+    
+}
+
+.container {
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    color:#3655dd;
+    font-size: 40px;
+    padding-top: 20px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 20px;
+    padding-bottom: 15px;
+    padding-top: 5px;
+}
+
+#buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#buttons button {
+    width: 120px;
+    height: 120px;
+    font-size: 60px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-label {
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+#rock {
+    background: #7d90e4;
+}
+
+#rock:hover:not(:disabled) {
+    box-shadow: 0 8px 25px blue;
+}
+
+#paper {
+    background: #7d90e4;
+}
+
+#paper:hover:not(:disabled) {
+    box-shadow: 0 8px 25px blue;
+}
+
+#scissors {
+    background: #7d90e4;
+}
+
+#scissors:hover:not(:disabled) {
+    box-shadow: 0 8px 25px blue;
+}
+
+#results {
+    background: #667eea;
+    color: white;
+    border-radius: 10px;
+    margin: 20px;
+    height: 60px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#score {
+    background: #d6d4d4;
+    border-radius: 10px;
+    color: #333;
+    font-weight: bold;
+    margin-left: 10px;
+    margin-bottom: 5px;
+    width: 420px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    position: fixed;
+    bottom: 20px;
+    text-align: center;
+    color: white;
+    font-size: 14px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
